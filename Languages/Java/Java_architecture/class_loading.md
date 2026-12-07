@@ -60,4 +60,3 @@ class StaticLoadedClass {
         System.out.println("Hello from StaticLoadedClass!");
     }
 }
-```
