@@ -6,8 +6,8 @@ The **Adapter Pattern** is a structural design pattern that allows objects with 
 ---
 
 ## 2. Problem & Solution
-- **Problem**: You have existing classes or third-party libraries (`XmlDataProvider`) that provide data in a specific format (e.g., XML), but your client application (`Client`) expects a different interface or format (e.g., JSON via [`IReports`](System-Design/adapter-pattern-notes.md)). You cannot or should not modify the existing source code due to lack of ownership or breaking change risks.
-- **Solution**: Create an adapter class ([`XmlDataProviderAdapter`](System-Design/adapter-pattern-notes.md)) that implements the target interface ([`IReports`](System-Design/adapter-pattern-notes.md)) and holds a reference to the adaptee ([`XmlDataProvider`](System-Design/adapter-pattern-notes.md)). The adapter translates client calls into calls understood by the adaptee and converts the response back into the format expected by the client.
+- **Problem**: You have existing classes or third-party libraries (`XmlDataProvider`) that provide data in a specific format (e.g., XML), but your client application (`Client`) expects a different interface or format (e.g., JSON via [`IReports`]). You cannot or should not modify the existing source code due to lack of ownership or breaking change risks.
+- **Solution**: Create an adapter class ([`XmlDataProviderAdapter`]) that implements the target interface ([`IReports`]) and holds a reference to the adaptee ([`XmlDataProvider`]). The adapter translates client calls into calls understood by the adaptee and converts the response back into the format expected by the client.
 
 ---
 
@@ -63,7 +63,7 @@ class XmlDataProviderAdapter implements IReports {
     }
 }
 
-// 4. Client code works only with IReports
+  4. Client code works only with IReports
 class Client {
     public void getReport(IReports report, String rawData) {
         System.out.println("Processed JSON: " + report.getJsonData(rawData));
@@ -80,27 +80,26 @@ public class AdapterPattern {
         // Output: Processed JSON: {"name":"Alice", "id":42}
     }
 }
-```
 
 ---
 
 ## 5. Line-by-Line Code Explanation
 
-### Block 1: Target Interface ([`IReports`](System-Design/adapter-pattern-notes.md:3))
-- [`interface IReports`](System-Design/adapter-pattern-notes.md:3): Declares the contract expected by the client.
-- [`String getJsonData(String data);`](System-Design/adapter-pattern-notes.md:5): The core method that takes raw data and returns JSON string.
+### Block 1: Target Interface ([`IReports`])
+- [`interface IReports`]: Declares the contract expected by the client.
+- [`String getJsonData(String data);`]: The core method that takes raw data and returns JSON string.
 
-### Block 2: Adaptee ([`XmlDataProvider`](System-Design/adapter-pattern-notes.md:9))
-- [`class XmlDataProvider`](System-Design/adapter-pattern-notes.md:9): The legacy or third-party service that outputs XML data.
-- [`String getXmlData(String data)`](System-Design/adapter-pattern-notes.md:11): Parses raw input (e.g., `"Alice:42"`) using [`indexOf(':')`](System-Design/adapter-pattern-notes.md:12) and [`substring()`](System-Design/adapter-pattern-notes.md:13) to wrap values into XML tags.
+### Block 2: Adaptee ([`XmlDataProvider`])
+- [`class XmlDataProvider`]: The legacy or third-party service that outputs XML data.
+- [`String getXmlData(String data)`]: Parses raw input (e.g., `"Alice:42"`) using [`indexOf(':')`] and [`substring()`] to wrap values into XML tags.
 
-### Block 3: Adapter ([`XmlDataProviderAdapter`](System-Design/adapter-pattern-notes.md:25))
-- [`class XmlDataProviderAdapter implements IReports`](System-Design/adapter-pattern-notes.md:25): Implements the target interface so the client can interact with it seamlessly.
-- [`private final XmlDataProvider xmlProvider;`](System-Design/adapter-pattern-notes.md:26): Holds composition reference to the adaptee.
-- [`getJsonData(String data)`](System-Design/adapter-pattern-notes.md:33): Calls [`xmlProvider.getXmlData(data)`](System-Design/adapter-pattern-notes.md:35), parses XML using string methods, and formats the output into JSON.
+### Block 3: Adapter ([`XmlDataProviderAdapter`])
+- [`class XmlDataProviderAdapter implements IReports`]: Implements the target interface so the client can interact with it seamlessly.
+- [`private final XmlDataProvider xmlProvider;`]: Holds composition reference to the adaptee.
+- [`getJsonData(String data)`]: Calls [`xmlProvider.getXmlData(data)`], parses XML using string methods, and formats the output into JSON.
 
-### Block 4: Client ([`Client`](System-Design/adapter-pattern-notes.md:55))
-- [`class Client`](System-Design/adapter-pattern-notes.md:55): Operates strictly against [`IReports`](System-Design/adapter-pattern-notes.md:3), remaining completely decoupled from XML or [`XmlDataProvider`](System-Design/adapter-pattern-notes.md:9).
+### Block 4: Client ([`Client`])
+- [`class Client`]: Operates strictly against [`IReports`], remaining completely decoupled from XML or [`XmlDataProvider`].
 
 ---
 
@@ -135,6 +134,6 @@ classDiagram
 ---
 
 ## 7. Production Improvements & Best Practices
-1. **Robust Parsing**: Avoid parsing XML/JSON with raw [`indexOf()`](System-Design/adapter-pattern-notes.md:37). Use robust parsers like DOM/SAX/JAXB for XML and Jackson/Gson for JSON.
+1. **Robust Parsing**: Avoid parsing XML/JSON with raw [`indexOf()`]. Use robust parsers like DOM/SAX/JAXB for XML and Jackson/Gson for JSON.
 2. **Error Handling**: Validate input (e.g., check for missing colons `:` or invalid integer formats).
 3. **Immutability & Dependency Injection**: Make adapter fields `final` and inject dependencies properly.

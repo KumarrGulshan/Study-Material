@@ -33,7 +33,7 @@ class ToyMachine {
     static Toy make(String type) {
         if (type.equals("car")) return new Car();
         return new Robot();
-    }
+    }(System-Design/facade-pattern-notes.md) 
 }
 Toy t = ToyMachine.make("car");
 ```

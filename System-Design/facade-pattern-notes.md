@@ -17,13 +17,13 @@ The **Facade Pattern** is a structural design pattern that provides a simplified
 
 1. **Subsystems (`PowerSupply`, `CoolingSystem`, `CPU`, `Memory`, `HardDrive`, `BIOS`, `OperatingSystem`):** Implement complex subsystem functionality. They have no knowledge of or reference to the facade.
 2. **Facade (`ComputerFacade`):** A single unified interface that knows which subsystem classes are responsible for a request and delegates client requests to appropriate subsystem objects.
-3. **Client (`FacadePattern`):** Interacts with the subsystem exclusively through the [`ComputerFacade`](System-Design/facade-pattern-notes.md) interface.
+3. **Client (`FacadePattern`):** Interacts with the subsystem exclusively through the [`ComputerFacade`]interface.
 
 ---
 
 ## 3. Java Implementation
 
-[`ComputerFacade.java`](System-Design/facade-pattern-notes.md) implements constructor dependency injection for testability and mocking, alongside a default constructor for clean client usage.
+[`ComputerFacade.java`] implements constructor dependency injection for testability and mocking, alongside a default constructor for clean client usage.
 
 ```java
 // Subsystems
@@ -238,9 +238,9 @@ Inside any method, you can only invoke methods on:
 4. **Any component the object holds** ("has-a" relationship / fields).
 
 ### How Facade Relates
-- [`ComputerFacade`](System-Design/facade-pattern-notes.md) calls methods on its own fields (`powerSupply`, `cpu`, etc.), which satisfies **Rule 4**.
-- [`BIOS.boot(CPU cpu, Memory memory)`](System-Design/facade-pattern-notes.md) calls `cpu.initialize()` and `memory.selfTest()` on parameters passed directly into the method, satisfying **Rule 2**.
-- The client only knows [`ComputerFacade`](System-Design/facade-pattern-notes.md) and calls [`ComputerFacade.startComputer()`](System-Design/facade-pattern-notes.md), preventing clients from reaching through deep subsystem chains.
+- [`ComputerFacade`]calls methods on its own fields (`powerSupply`, `cpu`, etc.), which satisfies **Rule 4**.
+- [`BIOS.boot(CPU cpu, Memory memory)`]calls `cpu.initialize()` and `memory.selfTest()` on parameters passed directly into the method, satisfying **Rule 2**.
+- The client only knows [`ComputerFacade`] and calls [`ComputerFacade.startComputer()`], preventing clients from reaching through deep subsystem chains.
 
 ---
 

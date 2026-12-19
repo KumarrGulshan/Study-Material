@@ -1,7 +1,7 @@
 # Low Level Design (LLD): Command Design Pattern Notes
 
 ## 1. Introduction & Motivation: Why the Command Pattern?
-- **Decoupling**: The sender (e.g., a [`Remote`](System-Design/command-pattern-notes.md) button or UI menu item) does not talk directly to the receiver (e.g., a [`Light`](System-Design/command-pattern-notes.md) or [`Chef`](System-Design/command-pattern-notes.md)). 
+- **Decoupling**: The sender (e.g., a [`Remote`] button or UI menu item) does not talk directly to the receiver (e.g., a [`Light`] or [`Chef`]). 
 - **Encapsulation**: A request is wrapped into a command object containing everything needed to perform an action: a reference to the receiver, the method to call, and parameters.
 - **Benefits**: Enables advanced features like undo/redo, command queuing, logging, macro recording, and deferred execution without changing invoker code.
 
@@ -53,7 +53,7 @@
 ## 5. Step-by-Step Architecture
 
 ### Step 1: The Command Interface
-Defines a uniform contract [`ICommand.execute()`](System-Design/command-pattern-notes.md) for all commands.
+Defines a uniform contract [`ICommand.execute()`]for all commands.
 ```java
 interface ICommand {
     void execute();
@@ -61,7 +61,7 @@ interface ICommand {
 ```
 
 ### Step 2: The Receiver Class
-The actual object that performs the work ([[`Light.turnOn()`](System-Design/command-pattern-notes.md)], [`Light.turnOff()`](System-Design/command-pattern-notes.md)).
+The actual object that performs the work ([[`Light.turnOn()`]], [`Light.turnOff()`]).
 ```java
 class Light {
     void turnOn()  { System.out.println("Light is ON"); }
@@ -70,7 +70,7 @@ class Light {
 ```
 
 ### Step 3: Concrete Commands
-Wraps the receiver and binds parameters/actions. [`this.light = light`](System-Design/command-pattern-notes.md) stores the receiver reference in the command's private pocket so it can be triggered later during [`execute()`](System-Design/command-pattern-notes.md).
+Wraps the receiver and binds parameters/actions. [`this.light = light`] stores the receiver reference in the command's private pocket so it can be triggered later during [`execute()`].
 ```java
 class LightOnCommand implements ICommand {
     private Light light;
@@ -98,7 +98,7 @@ class LightOffCommand implements ICommand {
 ```
 
 ### Step 4: The Invoker / Sender
-The [`Remote`](System-Design/command-pattern-notes.md) holds an array of [`ICommand`](System-Design/command-pattern-notes.md) slots. It never knows about [`Light`](System-Design/command-pattern-notes.md)—it only calls [`buttons[index].execute()`](System-Design/command-pattern-notes.md).
+The [`Remote`] holds an array of [`ICommand`] slots. It never knows about [`Light`]—it only calls [`buttons[index].execute()`].
 ```java
 class Remote {
     private ICommand[] buttons = new ICommand[4];
@@ -136,14 +136,14 @@ public class Main {
 ---
 
 ## 6. Dry Run & Execution Flow
-1. **Instantiation**: [`new Light()`](System-Design/command-pattern-notes.md) creates the receiver object. [`new Remote()`](System-Design/command-pattern-notes.md) creates an invoker with 4 null slots.
-2. **Command Setup**: [`new LightOnCommand(light)`](System-Design/command-pattern-notes.md) wraps the light inside the command object. [`remote.setCommand(0, ...)`] places it in slot 0.
+1. **Instantiation**: [`new Light()`] creates the receiver object. [`new Remote()`] creates an invoker with 4 null slots.
+2. **Command Setup**: [`new LightOnCommand(light)`] wraps the light inside the command object. [`remote.setCommand(0, ...)`] places it in slot 0.
 3. **Button Press**: [`remote.pressButton(0)`] looks up slot 0, retrieves [`LightOnCommand`], and invokes [`execute()`].
 4. **Action Delegation**: [`LightOnCommand.execute()`] calls [`light.turnOn()`], printing `"Light is ON"`.
 
 ---
 
 ## 7. Key Takeaways
-- **Sender/Receiver Decoupling**: [`Remote`](System-Design/command-pattern-notes.md) knows nothing about [`Light`](System-Design/command-pattern-notes.md); it only knows [`ICommand`](System-Design/command-pattern-notes.md).
-- **[`this.light = light`](System-Design/command-pattern-notes.md)**: Stores the receiver reference inside the command object instance so it persists after constructor execution.
-- **Extensibility**: Adding new devices (like a Fan, Garage Door, or AC) requires zero changes to [`Remote`](System-Design/command-pattern-notes.md)—just create new command classes implementing [`ICommand`](System-Design/command-pattern-notes.md).
+- **Sender/Receiver Decoupling**: [`Remote`] knows nothing about [`Light`]; it only knows [`ICommand`].
+- **[`this.light = light`]**: Stores the receiver reference inside the command object instance so it persists after constructor execution.
+- **Extensibility**: Adding new devices (like a Fan, Garage Door, or AC) requires zero changes to [`Remote`]—just create new command classes implementing [`ICommand`].
