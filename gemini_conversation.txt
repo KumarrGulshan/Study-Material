@@ -1,0 +1,6744 @@
+Gemini
+Math Problem Solutions
+https://share.gemini.google/wFGFtHd7LLTS
+Created with Everyday help December 18, 2026 at 11:31 AM
+Published December 18, 2026 at 08:03 PM
+
+Let's review the three "Time and Work" problems shown in your notes and complete the final one that gets cut off at the bottom
+.   
+JPG
+
+1. Top Problem (partially visible)
+
+Given: 
+𝐵
+B takes 15 days, 
+𝐶
+C takes 20 days (and based on the LCM of 60 and efficiency of 
+4
+4 for 
+𝐵
+B and 
+3
+3 for 
+𝐶
+C, 
+𝐴
+A's time was likely 10 days for an efficiency of 
+6
+6, giving 
+6
++
+4
++
+3
+=
+13
+6+4+3=13).
+
+Your answer: 
+60
+13
+=
+4
+8
+13
+13
+60
+	​
+
+=4
+13
+8
+	​
+
+ days (note that in the denominator it looks like 
+14
+14 written over/corrected, while the final mixed fraction uses 
+13
+13).
+   
+JPG
+
+Check: Assuming 
+𝐴
+=
+10
+A=10 days, 
+𝐵
+=
+15
+B=15 days, 
+𝐶
+=
+20
+C=20 days:
+
+60
+6
++
+4
++
+3
+=
+60
+13
+=
+4
+8
+13
+ days
+6+4+3
+60
+	​
+
+=
+13
+60
+	​
+
+=4
+13
+8
+	​
+
+ days
+
+Your final mixed fraction is correct!
+
+2. Middle Problem
+
+Problem: 
+𝐴
+A can do 
+1
+5
+th
+5
+1
+	​
+
+th part in 4 days. 
+𝐵
+B can do 
+1
+6
+th
+6
+1
+	​
+
+th part in 5 days. In how many days will the task be completed together?
+   
+JPG
+
+Your work:
+
+Total time for 
+𝐴
+=
+5
+×
+4
+=
+20
+A=5×4=20 days
+
+Total time for 
+𝐵
+=
+6
+×
+5
+=
+30
+B=6×5=30 days
+
+Total work (LCM of 20 and 30) 
+=
+60
+=60 units
+
+Efficiency of 
+𝐴
+=
+60
+20
+=
+3
+A=
+20
+60
+	​
+
+=3 units/day
+
+Efficiency of 
+𝐵
+=
+60
+30
+=
+2
+B=
+30
+60
+	​
+
+=2 units/day
+
+Combined time 
+=
+60
+3
++
+2
+=
+60
+5
+=
+12
+=
+3+2
+60
+	​
+
+=
+5
+60
+	​
+
+=12 days
+   
+JPG
+
+Check: Everything here is correct.
+
+3. Bottom Problem (completing your solution)
+
+Problem: 
+𝐴
+A alone can do a work in 30 days. 
+𝐵
+B alone can do the same work in 60 days. If they work together for 5 days, then what part of the work will be left?
+   
+JPG
+
+Your setup so far:
+
+Total work (LCM of 30 and 60) 
+=
+60
+=60 units
+
+Efficiency of 
+𝐴
+A (
+𝜂
+𝐴
+η
+A
+	​
+
+) 
+=
+2
+=2 units/day
+
+Efficiency of 
+𝐵
+B (
+𝜂
+𝐵
+η
+B
+	​
+
+) 
+=
+1
+=1 unit/day
+   
+JPG
+
+Completing the steps:
+
+Combined efficiency of 
+(
+𝐴
++
+𝐵
+)
+=
+2
++
+1
+=
+3
+(A+B)=2+1=3 units/day.
+
+Work completed in 5 days 
+=
+3
+×
+5
+=
+15
+=3×5=15 units.
+
+Work remaining 
+=
+60
+−
+15
+=
+45
+=60−15=45 units.
+
+Fraction (part) of work left:
+
+Remaining work
+Total work
+=
+45
+60
+=
+3
+4
+Total work
+Remaining work
+	​
+
+=
+60
+45
+	​
+
+=
+4
+3
+	​
+
+
+Final Answer: 
+3
+4
+4
+3
+	​
+
+ of the work will be left.
+
+You said Problem: A can do \frac{1}{5}\text{th} part in 4 days. B can do \frac{1}{6}\text{th} part in 5 days.…
+
+Problem: A can do \frac{1}{5}\text{th} part in 4 days. B can do \frac{1}{6}\text{th} part in 5 days. In how many days will the task be completed together?
+
+Your work:
+
+Total time for A = 5 \times 4 = 20 days
+
+Total time for B = 6 \times 5 = 30 days
+
+Can you tell me why
+
+Think of the entire task as being divided into equal parts (like slices of a pizza).
+
+For A:
+
+The problem says A completes 
+1
+5
+5
+1
+	​
+
+ (1 out of 5 equal parts) of the work in 4 days.
+
+If 1 part takes 4 days,
+
+Then all 5 parts (the complete task, 
+5
+5
+=
+1
+5
+5
+	​
+
+=1) will take:
+
+5
+×
+4
+=
+20
+ days
+5×4=20 days
+For B:
+
+The problem says B completes 
+1
+6
+6
+1
+	​
+
+ (1 out of 6 equal parts) of the work in 5 days.
+
+If 1 part takes 5 days,
+
+Then all 6 parts (the complete task, 
+6
+6
+=
+1
+6
+6
+	​
+
+=1) will take:
+
+6
+×
+5
+=
+30
+ days
+6×5=30 days
+
+The general rule:
+Whenever someone completes a fraction 
+𝑎
+𝑏
+b
+a
+	​
+
+ of a work in 
+𝐷
+D days, the time to finish the whole work (
+1
+1) is:
+
+Total time
+=
+𝐷
+×
+𝑏
+𝑎
+Total time=D×
+a
+b
+	​
+
+
+(Just flip the fraction and multiply it by the number of days.) Here, flipping 
+1
+5
+5
+1
+	​
+
+ gives 
+5
+5, and flipping 
+1
+6
+6
+1
+	​
+
+ gives 
+6
+6.
+
+Your solution is completely correct! Here is a quick check of your steps:
+
+Prime factorization:
+
+48
+=
+2
+4
+×
+3
+48=2
+4
+×3
+
+72
+=
+2
+3
+×
+3
+2
+72=2
+3
+×3
+2
+
+108
+=
+2
+2
+×
+3
+3
+108=2
+2
+×3
+3
+
+LCM: Taking the highest power of each prime gives 
+2
+4
+×
+3
+3
+=
+16
+×
+27
+=
+432
+ seconds
+2
+4
+×3
+3
+=16×27=432 seconds.
+
+Converting to minutes: 
+432
+÷
+60
+=
+7
+432÷60=7 with a remainder of 
+12
+12, which is 7 minutes and 12 seconds.
+
+Final time: Adding 
+7
+ min 
+12
+ sec
+7 min 12 sec to 
+8
+:
+20
+ a.m.
+8:20 a.m. gives 
+8
+:
+27
+:
+12
+ a.m.
+8:27:12 a.m.
+   
+JPG
+
+Also, at the very top of the page, 
+3600
+1000
+=
+3.6
+1000
+3600
+	​
+
+=3.6 is correct as well
+. Everything here is clean and accurate!   
+JPG
+
+You said Why we take lcm
+
+Why we take lcm
+
+We take the LCM (Least Common Multiple) whenever different events repeat on fixed cycles and we want to find the first time they line up together again.
+
+Using your traffic light problem as an example:
+
+Light 1 changes every 48 seconds, so it changes at: 
+48
+,
+96
+,
+144
+,
+192
+,
+240
+,
+288
+,
+336
+,
+384
+,
+432
+ s
+…
+48,96,144,192,240,288,336,384,432 s…
+
+Light 2 changes every 72 seconds, so it changes at: 
+72
+,
+144
+,
+216
+,
+288
+,
+360
+,
+432
+ s
+…
+72,144,216,288,360,432 s…
+
+Light 3 changes every 108 seconds, so it changes at: 
+108
+,
+216
+,
+324
+,
+432
+ s
+…
+108,216,324,432 s…
+   
+JPG
+
+Notice how each list is just the multiples of that light's interval:
+
+Common Multiple: A time when all three lights change at the exact same second (like 
+432
+432, 
+864
+864, 
+1296
+1296, etc.).
+
+Least (Lowest): Because the question asks when they will next change together, we want the smallest (first) common multiple—which is 
+432
+432 seconds
+.   
+JPG
+
+How to spot when to use LCM in exams:
+
+Whenever a word problem asks for the next time things happen together—like:
+
+Traffic lights changing simultaneously
+   
+JPG
+
+Bells ringing together
+
+Runners meeting again at the starting line
+
+Instead of writing out long lists of multiples by hand, taking the LCM gives you that exact first matching number in one step.
+
+Let's review both problems in your notes—your work is spot on!
+
+1. Ratio & HCF Problem
+
+Problem: Two numbers are in the ratio 
+7
+:
+11
+7:11. If their HCF is 
+28
+28, then the sum of the two numbers is:
+
+Your work:
+
+𝑁
+1
+=
+7
+×
+28
+N
+1
+	​
+
+=7×28 and 
+𝑁
+2
+=
+11
+×
+28
+N
+2
+	​
+
+=11×28
+
+Sum
+=
+7
+×
+28
++
+11
+×
+28
+=
+28
+(
+7
++
+11
+)
+=
+28
+×
+18
+Sum=7×28+11×28=28(7+11)=28×18
+
+You noted the unit digit ends in 
+4
+4 (
+8
+×
+8
+=
+64
+8×8=64).
+
+Completing the multiplication:
+
+28
+×
+18
+=
+504
+28×18=504
+
+
+(Quick mental math tip: 
+28
+×
+(
+20
+−
+2
+)
+=
+560
+−
+56
+=
+504
+28×(20−2)=560−56=504.)
+   
+JPG
+
+2. Time and Distance Problem
+
+Problem: If a student walks from his house to school at 
+5
+ km/hr
+5 km/hr, he is late by 
+30
+30 minutes. However, if he walks at 
+6
+ km/hr
+6 km/hr, he is late by 
+5
+5 minutes only. What is the distance between his house and school?
+
+Your work:
+
+Case 1: Speed 
+=
+5
+ km/hr
+=5 km/hr, Time 
+=
+𝑡
+⟹
+𝑑
+1
+=
+5
+𝑡
+=t⟹d
+1
+	​
+
+=5t
+
+Case 2: Speed 
+=
+6
+ km/hr
+=6 km/hr, Time 
+=
+𝑡
+−
+25
+60
+ hr
+=t−
+60
+25
+	​
+
+ hr (since the time difference is 
+30
+−
+5
+=
+25
+ minutes
+30−5=25 minutes)
+
+𝑑
+2
+=
+6
+(
+𝑡
+−
+25
+60
+)
+=
+6
+𝑡
+−
+25
+10
+=
+6
+𝑡
+−
+5
+2
+d
+2
+	​
+
+=6(t−
+60
+25
+	​
+
+)=6t−
+10
+25
+	​
+
+=6t−
+2
+5
+	​
+
+
+Setting 
+𝑑
+1
+=
+𝑑
+2
+d
+1
+	​
+
+=d
+2
+	​
+
+:
+
+5
+𝑡
+=
+6
+𝑡
+−
+5
+2
+⟹
+𝑡
+=
+5
+2
+ hr
+5t=6t−
+2
+5
+	​
+
+⟹t=
+2
+5
+	​
+
+ hr
+
+Distance 
+=
+5
+×
+5
+2
+=
+25
+2
+=
+12
+1
+2
+ km
+=5×
+2
+5
+	​
+
+=
+2
+25
+	​
+
+=12
+2
+1
+	​
+
+ km
+   
+JPG
+
+Check: Your method and final answer of 
+12.5
+ km
+12.5 km (
+12
+1
+2
+ km
+12
+2
+1
+	​
+
+ km) are completely correct!
+
+(Shortcut for exams: For "late/early" problems, you can also use 
+Distance
+=
+𝑆
+1
+×
+𝑆
+2
+𝑆
+2
+−
+𝑆
+1
+×
+Time Difference (in hours)
+Distance=
+S
+2
+	​
+
+−S
+1
+	​
+
+S
+1
+	​
+
+×S
+2
+	​
+
+	​
+
+×Time Difference (in hours). Here: 
+5
+×
+6
+6
+−
+5
+×
+25
+60
+=
+30
+×
+25
+60
+=
+25
+2
+=
+12.5
+ km
+6−5
+5×6
+	​
+
+×
+60
+25
+	​
+
+=30×
+60
+25
+	​
+
+=
+2
+25
+	​
+
+=12.5 km.)
+
+Let's check all three problems across both pages of your notes.
+
+1. Sedan Tires Problem (Page 1, top)
+
+Problem: There are 5 tires in a sedan (4 road tires and 1 spare) which are to be used equally in a journey to travel 
+40
+,
+000
+ km
+40,000 km. What is the number of km of use of each tire?
+
+Your work:
+
+40000
+5
+=
+8000
+ km
+5
+40000
+	​
+
+=8000 km
+
+40000
+−
+8000
+=
+32000
+ km
+40000−8000=32000 km
+   
+JPG
+
+Check: Correct! Each tire is rested for 
+8
+,
+000
+ km
+8,000 km, so each one is used for 
+32
+,
+000
+ km
+32,000 km.
+(Alternatively: total tire-km needed 
+=
+4
+×
+40
+,
+000
+=
+160
+,
+000
+ km
+=4×40,000=160,000 km, divided equally among 5 tires 
+=
+160
+,
+000
+5
+=
+32
+,
+000
+ km
+=
+5
+160,000
+	​
+
+=32,000 km.)
+
+2. Ram's Walking Speed Problem (Page 1, bottom & Page 2, top)
+
+Problem: Ram walks 
+36
+ km
+36 km partly at 
+3
+ km/hr
+3 km/hr and partly at 
+4
+ km/hr
+4 km/hr. If he had walked at 
+3
+ km/hr
+3 km/hr when he walked at 
+4
+ km/hr
+4 km/hr and vice versa, he would have walked only 
+34
+ km
+34 km. What was the total time spent walking?
+
+Your work:
+
+Case 1: 
+3
+𝑥
++
+4
+𝑦
+=
+36
+⟹
+𝑥
+=
+36
+−
+4
+𝑦
+3
+3x+4y=36⟹x=
+3
+36−4y
+	​
+
+
+Case 2: 
+3
+𝑦
++
+4
+𝑥
+=
+34
+3y+4x=34
+
+Substituting 
+𝑥
+x:
+
+3
+𝑦
++
+4
+(
+36
+−
+4
+𝑦
+3
+)
+=
+34
+3y+4(
+3
+36−4y
+	​
+
+)=34
+9
+𝑦
++
+4
+(
+36
+−
+4
+𝑦
+)
+=
+102
+9y+4(36−4y)=102
+144
+−
+7
+𝑦
+=
+102
+⟹
+7
+𝑦
+=
+42
+⟹
+𝑦
+=
+6
+ hr
+144−7y=102⟹7y=42⟹y=6 hr
+
+Substituting 
+𝑦
+=
+6
+y=6 back into 
+𝑥
+x:
+
+𝑥
+=
+36
+−
+24
+3
+=
+12
+3
+=
+4
+ hr
+x=
+3
+36−24
+	​
+
+=
+3
+12
+	​
+
+=4 hr
+
+Total time: 
+6
++
+4
+=
+10
+ hr
+6+4=10 hr
+   
+JPG
+
+Check: Correct! The total time is 
+10
+ hours
+10 hours.
+
+(Shortcut for exams: Whenever coefficients swap like 
+3
+𝑥
++
+4
+𝑦
+=
+36
+3x+4y=36 and 
+4
+𝑥
++
+3
+𝑦
+=
+34
+4x+3y=34, just add both equations directly! You get 
+7
+𝑥
++
+7
+𝑦
+=
+70
+⟹
+𝑥
++
+𝑦
+=
+10
+ hr
+7x+7y=70⟹x+y=10 hr in a single step.)
+
+3. Old Man & Young Man Meeting Problem (Page 2, bottom)
+
+Problem: An old man takes 
+30
+30 minutes and a young man takes 
+20
+20 minutes to walk from apartment to office. One day, the old man started at 
+10
+:
+00
+ a.m.
+10:00 a.m. and the young man at 
+10
+:
+05
+ a.m.
+10:05 a.m. When will they meet?
+
+Your work:
+
+Let total distance 
+=
+𝑥
+=x.
+
+Speed of old man 
+=
+𝑥
+30
+=
+30
+x
+	​
+
+, speed of young man 
+=
+𝑥
+20
+=
+20
+x
+	​
+
+.
+
+Setting distances equal at the meeting point:
+
+𝑥
+30
+⋅
+𝑡
+=
+𝑥
+20
+(
+𝑡
+−
+5
+)
+30
+x
+	​
+
+⋅t=
+20
+x
+	​
+
+(t−5)
+2
+3
+𝑡
+=
+𝑡
+−
+5
+3
+2
+	​
+
+t=t−5
+2
+𝑡
+=
+3
+𝑡
+−
+15
+⟹
+𝑡
+=
+15
+ minutes
+2t=3t−15⟹t=15 minutes
+
+Adding 
+15
+15 minutes to 
+10
+:
+00
+ a.m.
+10:00 a.m. gives 
+10
+:
+15
+ a.m.
+10:15 a.m.
+   
+JPG
+
+Check: Correct! They meet at 
+10
+:
+15
+ a.m.
+10:15 a.m. (the old man walks for 15 minutes covering half the distance, and the young man walks for 10 minutes covering the same half).
+
+Both of your boat-and-stream solutions are completely correct, and your intro notes on Ratio and Proportion look great too. Here is a quick verification of each:
+
+1. Boat & River Round Trip (Page 1)
+
+Problem: A man can row 
+8
+ km/hr
+8 km/hr in still water. When the river is running at 
+2
+ km/hr
+2 km/hr, it takes him 
+3
+ hours 
+12
+ minutes
+3 hours 12 minutes to row to a place and back. How far is the place?
+
+Your work:
+
+Downstream speed: 
+𝑢
++
+𝑣
+=
+8
++
+2
+=
+10
+ km/hr
+u+v=8+2=10 km/hr
+
+Upstream speed: 
+𝑢
+−
+𝑣
+=
+8
+−
+2
+=
+6
+ km/hr
+u−v=8−2=6 km/hr
+
+Equating distances: 
+10
+𝑡
+1
+=
+6
+𝑡
+2
+⟹
+5
+𝑡
+1
+=
+3
+𝑡
+2
+⟹
+𝑡
+1
+=
+3
+𝑡
+2
+5
+10t
+1
+	​
+
+=6t
+2
+	​
+
+⟹5t
+1
+	​
+
+=3t
+2
+	​
+
+⟹t
+1
+	​
+
+=
+5
+3t
+2
+	​
+
+	​
+
+
+Total time: 
+𝑡
+1
++
+𝑡
+2
+=
+3
++
+12
+60
+=
+3
++
+1
+5
+=
+16
+5
+ hr
+t
+1
+	​
+
++t
+2
+	​
+
+=3+
+60
+12
+	​
+
+=3+
+5
+1
+	​
+
+=
+5
+16
+	​
+
+ hr
+
+Substituting 
+𝑡
+1
+t
+1
+	​
+
+: 
+3
+𝑡
+2
+5
++
+𝑡
+2
+=
+8
+𝑡
+2
+5
+=
+16
+5
+⟹
+𝑡
+2
+=
+2
+ hrs
+5
+3t
+2
+	​
+
+	​
+
++t
+2
+	​
+
+=
+5
+8t
+2
+	​
+
+	​
+
+=
+5
+16
+	​
+
+⟹t
+2
+	​
+
+=2 hrs
+
+Distance: 
+𝑑
+=
+6
+×
+2
+=
+12
+ km
+d=6×2=12 km
+   
+JPG
+
+Check: Correct! (Check: 
+12
+10
++
+12
+6
+=
+1.2
++
+2
+=
+3.2
+ hrs
+=
+3
+ hrs 
+12
+ min
+10
+12
+	​
+
++
+6
+12
+	​
+
+=1.2+2=3.2 hrs=3 hrs 12 min.)
+
+2. Upstream & Downstream Simultaneous Equations (Page 1 bottom & Page 2)
+
+Problem: A man can row 
+30
+ km
+30 km upstream and 
+44
+ km
+44 km downstream in 
+10
+ hours
+10 hours, while he can row 
+40
+ km
+40 km upstream and 
+55
+ km
+55 km downstream in 
+13
+ hours
+13 hours. Find the rate of the current (
+𝑣
+v) and the speed of the man in still water (
+𝑢
+u).
+
+Your work:
+
+Case 1: 
+30
+𝑢
+−
+𝑣
++
+44
+𝑢
++
+𝑣
+=
+10
+u−v
+30
+	​
+
++
+u+v
+44
+	​
+
+=10
+
+Case 2: 
+40
+𝑢
+−
+𝑣
++
+55
+𝑢
++
+𝑣
+=
+13
+u−v
+40
+	​
+
++
+u+v
+55
+	​
+
+=13
+
+Substituting 
+𝑝
+=
+1
+𝑢
+−
+𝑣
+p=
+u−v
+1
+	​
+
+ and 
+𝑞
+=
+1
+𝑢
++
+𝑣
+q=
+u+v
+1
+	​
+
+:
+
+30
+𝑝
++
+44
+𝑞
+=
+10
+30p+44q=10
+
+40
+𝑝
++
+55
+𝑞
+=
+13
+40p+55q=13
+
+Solving gives 
+𝑝
+=
+1
+5
+p=
+5
+1
+	​
+
+ and 
+𝑞
+=
+1
+11
+q=
+11
+1
+	​
+
+, which means:
+
+𝑢
+−
+𝑣
+=
+5
+u−v=5
+
+𝑢
++
+𝑣
+=
+11
+u+v=11
+
+Adding both equations: 
+2
+𝑢
+=
+16
+⟹
+𝑢
+=
+8
+ km/hr
+2u=16⟹u=8 km/hr
+
+Substituting back: 
+8
+−
+𝑣
+=
+5
+⟹
+𝑣
+=
+3
+ km/hr
+8−v=5⟹v=3 km/hr
+   
+JPG
++ 1
+
+Check: Correct! (Check: 
+30
+5
++
+44
+11
+=
+6
++
+4
+=
+10
+ hrs
+5
+30
+	​
+
++
+11
+44
+	​
+
+=6+4=10 hrs, and 
+40
+5
++
+55
+11
+=
+8
++
+5
+=
+13
+ hrs
+5
+40
+	​
+
++
+11
+55
+	​
+
+=8+5=13 hrs.)
+
+3. Ratio & Proportions Notes (Page 2 bottom)
+
+Your definitions (
+𝑎
+:
+𝑏
+⟹
+𝑎
+𝑏
+a:b⟹
+b
+a
+	​
+
+ and 
+𝑎
+:
+𝑏
+:
+:
+𝑐
+:
+𝑑
+⟹
+𝑎
+𝑏
+=
+𝑐
+𝑑
+a:b::c:d⟹
+b
+a
+	​
+
+=
+d
+c
+	​
+
+) are accurate, and the cut-off example at the bottom looks like you're correctly making the common term 
+𝑏
+b equal (
+35
+35 in both 
+21
+35
+35
+21
+	​
+
+ and 
+35
+40
+40
+35
+	​
+
+) to combine ratios
+.
+
+image_f9d775.jpg
+You said Hey, can you hear me?
+
+Hey, can you hear me?
+
+Loud and clear. I'm right here and ready to help with whatever you need.
+
+You said Okay, so I was on ratio and proportion and the question of that of this topic is quite easy so I wan…
+
+Okay, so I was on ratio and proportion and the question of that of this topic is quite easy so I want to move uh further and and I want to cover now ratio and proportion on age.
+
+Let's jump into age problems. We can work through your notes, practice examples, or look at any specific questions you want to tackle next.
+
+You said Okay, so can you see the question?
+
+Okay, so can you see the question?
+
+I see it. The problem states that the ages of Romol and Vishal are in the ratio three to two, and after five years, the ratio will be four to three.
+
+Your setup of letting their present ages be 
+3
+𝑥
+3x and 
+2
+𝑥
+2x is spot on. When you set up the equation for five years from now, 
+3
+𝑥
++
+5
+2
+𝑥
++
+5
+=
+4
+3
+2x+5
+3x+5
+	​
+
+=
+3
+4
+	​
+
+, cross-multiplying gives 
+3
+(
+3
+𝑥
++
+5
+)
+=
+4
+(
+2
+𝑥
++
+5
+)
+3(3x+5)=4(2x+5).
+
+Solving that gives 
+9
+𝑥
++
+15
+=
+8
+𝑥
++
+20
+9x+15=8x+20, which simplifies to 
+𝑥
+=
+5
+x=5.
+
+So, Romol's present age is 
+3
+×
+5
+=
+15
+3×5=15 years, and Vishal's is 
+2
+×
+5
+=
+10
+2×5=10 years. Your logic is completely solid!
+
+You said say this question and help me to understand this
+
+say this question and help me to understand this
+
+Your work on both of these problems is spot-on.
+
+First Problem: Amit's Age
+
+You correctly set up the relationship that his difference from Deepak equals his difference from Vikash, which leads to doubling his age to match the sum of the other two. Since Deepak plus Vikash is 
+52
+52, Amit's age works out to exactly half of that, giving 
+26
+ years
+26 years.
+
+Second Problem: Kamla's Son
+
+Your setup tracking Kamla's age before marriage is perfect.
+
+Letting 
+𝐾
+K be her present age, the equation 
+𝐾
+=
+5
+4
+(
+𝐾
+−
+6
+)
+K=
+4
+5
+	​
+
+(K−6) accurately captures that her age today is one and a quarter times what it was six years ago.
+
+Solving that gives her present age as 
+30
+ years
+30 years.
+
+Then, calculating one-tenth of her age gives her son's age as 
+3
+ years
+3 years.
+
+Your algebra is clean and your logic follows right through.
+
+You said Hey, can you see this? I want you to make me understand in a very simple way and and also help me to…
+
+Hey, can you see this? I want you to make me understand in a very simple way and and also help me to remember all the formula that is written on my notes like area and for and and all for different shapes and sizes.
+
+I'm looking through your notes, and we can break these down by grouping shapes that share similar rules so they're much easier to remember. Would you like to start with the four-sided shapes or the triangles first?
+
+Area Formulas (from Notes)
+
+Geometry reference
+
+Square: Area = 
+𝑎
+2
+a
+2
+ or 
+1
+2
+𝑑
+2
+2
+1
+	​
+
+d
+2
+
+Rectangle: Area = 
+𝑙
+×
+𝑏
+l×b
+
+Triangle: Area = 
+1
+2
+×
+𝑏
+×
+ℎ
+2
+1
+	​
+
+×b×h (or Heron's formula 
+𝑠
+(
+𝑠
+−
+𝑎
+)
+(
+𝑠
+−
+𝑏
+)
+(
+𝑠
+−
+𝑐
+)
+s(s−a)(s−b)(s−c)
+	​
+
+ with 
+𝑠
+=
+𝑎
++
+𝑏
++
+𝑐
+2
+s=
+2
+a+b+c
+	​
+
+)
+
+Parallelogram: Area = 
+𝑏
+×
+ℎ
+b×h or 
+1
+2
+×
+𝑑
+1
+×
+𝑑
+2
+2
+1
+	​
+
+×d
+1
+	​
+
+×d
+2
+	​
+
+
+Rhombus: All sides equal, angles 
+≠
+90
+∘
+
+=90
+∘
+
+Trapezium: Area = 
+1
+2
+(
+𝑎
++
+𝑏
+)
+ℎ
+2
+1
+	​
+
+(a+b)h
+
+I've put a summary of your area formulas on screen.
+
+To keep it simple, think of most of these as different forms of multiplication.
+
+For rectangles and squares, area is just length times width. Parallelograms and rhombuses use that same—
+
+You said I want to cover triangle first.
+
+I want to cover triangle first.
+
+For triangles, start with the most common formula: area is half of base times height. Use this whenever you know how tall the triangle is and the length of its bottom side.
+
+You said Yeah, help me to help me to remember all those formula like uh square, rectangle, triangle, quadrila…
+
+Yeah, help me to help me to remember all those formula like uh square, rectangle, triangle, quadrilateral, trapezium, rhombus, parallelogram and different kinds of triangle.
+
+Area Formulas (from Notes)
+
+Geometry reference
+
+Square: Area = 
+𝑎
+2
+a
+2
+ or 
+1
+2
+𝑑
+2
+2
+1
+	​
+
+d
+2
+
+Rectangle: Area = 
+𝑙
+×
+𝑏
+l×b
+
+Triangle: Area = 
+1
+2
+×
+𝑏
+×
+ℎ
+2
+1
+	​
+
+×b×h (or Heron's formula 
+𝑠
+(
+𝑠
+−
+𝑎
+)
+(
+𝑠
+−
+𝑏
+)
+(
+𝑠
+−
+𝑐
+)
+s(s−a)(s−b)(s−c)
+	​
+
+ with 
+𝑠
+=
+𝑎
++
+𝑏
++
+𝑐
+2
+s=
+2
+a+b+c
+	​
+
+)
+
+Parallelogram: Area = 
+𝑏
+×
+ℎ
+b×h or 
+1
+2
+×
+𝑑
+1
+×
+𝑑
+2
+2
+1
+	​
+
+×d
+1
+	​
+
+×d
+2
+	​
+
+
+Rhombus: All sides equal, angles 
+≠
+90
+∘
+
+=90
+∘
+
+Trapezium: Area = 
+1
+2
+(
+𝑎
++
+𝑏
+)
+ℎ
+2
+1
+	​
+
+(a+b)h
+
+For all those, think of them as building blocks.
+
+Four-sided shapes:
+
+A rectangle is length times width.
+
+A square is just a rectangle where sides are equal, so it's side squared.
+
+A parallelogram is pushed over, but it uses the exact same base times height rule.
+
+A rhombus is a special parallelogram where area is half the product of its diagonals.
+
+For a trapezium, you average the two parallel sides and multiply by the height.
+
+Triangles:
+
+The standard way is half base times height.
+
+If you only know the three sides, you use Heron's formula, finding the semi-perimeter first.
+
+For an equilateral triangle with all equal sides, the height is proportional to the side, simplifying the area to the side squared times the square root of three over four.
+
+Does that breakdown help connect them together?
+
+You said No, I didn't I didn't I didn't understand fully.
+
+No, I didn't I didn't I didn't understand fully.
+
+Let's pick just one to start so it's completely clear.
+
+Think of the rectangle as your base: area is just the length times the width. A square is identical, just with all sides equal, so you multiply the same side by itself.
+
+For parallelograms and rhombuses, even though they tilt, the space inside still works the same way: base times height.
+
+Does that connection between them make sense so far?
+
+You said So you are saying parallelogram and rhombus are same but the what the what the length and width of o…
+
+So you are saying parallelogram and rhombus are same but the what the what the length and width of of these sizes are different like in rhombus in rhombus we calculate form area with with like a square but in parallelogram we use length in length times breadth.
+
+Think of a rhombus as a special parallelogram. It has all equal sides like a square, but because it leans at an angle, you can't just multiply side by side.
+
+Instead, you use the exact same base times height formula as a parallelogram, or multiply both diagonals and divide by two.
+
+You said And what is quadrilateral?
+
+And what is quadrilateral?
+
+A quadrilateral is just the umbrella term for any shape with four straight sides.
+
+All the shapes in your notes—rectangles, squares, parallelograms, rhombuses, and trapeziums—are just specific types of quadrilaterals.
+
+You said Okay, so how how can we calculate height in trapezium?
+
+Okay, so how how can we calculate height in trapezium?
+
+You usually find the height by dropping a straight line from one of the top corners down to the bottom base. That creates a right-angled triangle, so you can calculate the height using the side lengths and angles, or simply measure the straight vertical distance between the two parallel lines.
+
+Your notes on circle formulas and all three solved problems are completely correct! Here is a quick verification of everything on both pages:
+
+1. Circle Formulas (Left Page)
+
+Area of a circle: 
+𝜋
+𝑟
+2
+πr
+2
+
+Area of a semicircle: 
+𝜋
+𝑟
+2
+2
+2
+πr
+2
+	​
+
+
+Area of a sector (angle 
+𝜃
+∘
+θ
+∘
+): 
+𝜃
+360
+×
+𝜋
+𝑟
+2
+360
+θ
+	​
+
+×πr
+2
+
+Circumference: 
+2
+𝜋
+𝑟
+2πr
+
+Arc length: 
+𝜃
+360
+×
+2
+𝜋
+𝑟
+360
+θ
+	​
+
+×2πr
+   
+JPG
+
+Your unitary method breakdown (
+360
+∘
+=
+𝜋
+𝑟
+2
+⟹
+1
+∘
+=
+𝜋
+𝑟
+2
+360
+⟹
+𝜃
+∘
+=
+𝜃
+360
+𝜋
+𝑟
+2
+360
+∘
+=πr
+2
+⟹1
+∘
+=
+360
+πr
+2
+	​
+
+⟹θ
+∘
+=
+360
+θ
+	​
+
+πr
+2
+) is a great way to remember it without cramming
+.   
+JPG
+
+2. Square Area Increase Problem
+
+Problem: If each side of a square is increased by 
+150
+%
+150%, find the increase percent in its area
+.   
+JPG
+
+Check:
+
+Original side 
+=
+𝑎
+=a, Original area 
+=
+𝑎
+2
+=a
+2
+
+New side 
+=
+𝑎
++
+150
+100
+𝑎
+=
+𝑎
++
+3
+2
+𝑎
+=
+5
+𝑎
+2
+=a+
+100
+150
+	​
+
+a=a+
+2
+3
+	​
+
+a=
+2
+5a
+	​
+
+
+New area 
+=
+(
+5
+𝑎
+2
+)
+2
+=
+25
+𝑎
+2
+4
+=(
+2
+5a
+	​
+
+)
+2
+=
+4
+25a
+2
+	​
+
+
+Increase 
+=
+25
+𝑎
+2
+4
+−
+𝑎
+2
+=
+21
+𝑎
+2
+4
+=
+4
+25a
+2
+	​
+
+−a
+2
+=
+4
+21a
+2
+	​
+
+
+Percentage increase 
+=
+21
+𝑎
+2
+/
+4
+𝑎
+2
+×
+100
+=
+21
+×
+25
+=
+525
+%
+=
+a
+2
+21a
+2
+/4
+	​
+
+×100=21×25=525%
+   
+JPG
+
+(Quick exam shortcut: You can use the successive percentage formula 
+𝑥
++
+𝑦
++
+𝑥
+𝑦
+100
+x+y+
+100
+xy
+	​
+
+. Here: 
+150
++
+150
++
+150
+×
+150
+100
+=
+300
++
+225
+=
+525
+%
+150+150+
+100
+150×150
+	​
+
+=300+225=525%.)
+
+3. Arc Length & Radius Problem
+
+Problem: An arc of length 
+22
+ cm
+22 cm subtends an angle of 
+72
+∘
+72
+∘
+ at the centre. What is the radius?
+
+Check:
+
+22
+=
+72
+360
+×
+2
+×
+22
+7
+×
+𝑟
+22=
+360
+72
+	​
+
+×2×
+7
+22
+	​
+
+×r
+22
+=
+1
+5
+×
+44
+7
+𝑟
+=
+2
+35
+×
+11
+𝑟
+22=
+5
+1
+	​
+
+×
+7
+44
+	​
+
+r=
+35
+2
+	​
+
+×11r
+
+
+Canceling 
+22
+22 from both sides leaves 
+𝑟
+=
+35
+2
+=
+17.5
+ cm
+r=
+2
+35
+	​
+
+=17.5 cm. (Everything in your final step is correct—just make sure your written 35 doesn't look like a 32 when revising later!)
+
+JPG
+4. Inscribed vs. Circumscribed Circles in a Square
+
+Problem: Find the ratio between the areas of two circles inscribed in and circumscribed about the same square
+.   
+JPG
+
+Check:
+
+Inscribed circle (inside): Diameter 
+=
+= side of square (
+𝑎
+a), so 
+𝑟
+=
+𝑎
+2
+r=
+2
+a
+	​
+
+.
+
+Circumscribed circle (outside): Diameter 
+=
+= diagonal of square (
+𝑎
+2
+a
+2
+	​
+
+), so 
+𝑅
+=
+𝑎
+2
+2
+R=
+2
+a
+2
+	​
+
+	​
+
+.
+
+Ratio of areas:
+
+𝜋
+𝑟
+2
+𝜋
+𝑅
+2
+=
+(
+𝑎
+2
+)
+2
+(
+𝑎
+2
+2
+)
+2
+=
+𝑎
+2
+/
+4
+2
+𝑎
+2
+/
+4
+=
+1
+:
+2
+πR
+2
+πr
+2
+	​
+
+=
+(
+2
+a
+2
+	​
+
+	​
+
+)
+2
+(
+2
+a
+	​
+
+)
+2
+	​
+
+=
+2a
+2
+/4
+a
+2
+/4
+	​
+
+=1:2
+
+   
+JPG
+
+Your notes on the wheels problem and permutation & combination look solid, and I've checked every step across both pages (note that the image is rotated 90° clockwise).
+
+1. Front & Rear Wheels Problem (Top/Right Page)
+
+Problem: The circumference of the front wheels of a car is 
+133
+ m
+133 m and that of the rear wheels is 
+190
+ m
+190 m. What is the distance travelled by the car when the front wheel has done 
+9
+9 more revolutions than the rear wheel?
+
+Check:
+
+Rear revolutions 
+=
+𝑥
+=x, Front revolutions 
+=
+𝑥
++
+9
+=x+9
+
+Since both cover the same distance:
+
+190
+𝑥
+=
+133
+(
+𝑥
++
+9
+)
+190x=133(x+9)
+190
+𝑥
+−
+133
+𝑥
+=
+9
+×
+133
+190x−133x=9×133
+57
+𝑥
+=
+1197
+⟹
+𝑥
+=
+1197
+57
+=
+21
+57x=1197⟹x=
+57
+1197
+	​
+
+=21
+
+Distance 
+=
+21
+×
+190
+=
+3990
+ meters
+=21×190=3990 meters
+   
+JPG
+
+Verdict: Completely correct!
+
+2. Permutation & Combination Basics
+
+Your distinction is right on point:
+
+Combination (
+𝑛
+𝐶
+𝑟
+n
+C
+r
+	​
+
+): Only selection (order doesn't matter), e.g., selecting 
+2
+2 from 
+{
+𝑎
+,
+𝑏
+,
+𝑐
+}
+{a,b,c} gives 
+3
+3 groups (
+𝑎
+𝑏
+,
+𝑏
+𝑐
+,
+𝑐
+𝑎
+ab,bc,ca).
+
+Permutation (
+𝑛
+𝑃
+𝑟
+n
+P
+r
+	​
+
+): Selection + arrangement (order matters), e.g., 
+3
+𝑃
+2
+=
+6
+3
+P
+2
+	​
+
+=6.
+
+Formulas checked:
+
+𝑛
+𝐶
+𝑟
+=
+𝑛
+!
+(
+𝑛
+−
+𝑟
+)
+!
+𝑟
+!
+n
+C
+r
+	​
+
+=
+(n−r)!r!
+n!
+	​
+
+
+𝑛
+𝑃
+𝑟
+=
+𝑛
+!
+(
+𝑛
+−
+𝑟
+)
+!
+=
+𝑛
+𝐶
+𝑟
+×
+𝑟
+!
+n
+P
+r
+	​
+
+=
+(n−r)!
+n!
+	​
+
+=
+n
+C
+r
+	​
+
+×r!
+
+100
+𝐶
+98
+=
+100
+𝐶
+2
+=
+100
+×
+99
+2
+100
+C
+98
+	​
+
+=
+100
+C
+2
+	​
+
+=
+2
+100×99
+	​
+
+ (using the property 
+𝑛
+𝐶
+𝑟
+=
+𝑛
+𝐶
+𝑛
+−
+𝑟
+n
+C
+r
+	​
+
+=
+n
+C
+n−r
+	​
+
+).
+   
+JPG
+
+Verdict: All correct.
+
+3. Word Arrangement Problems (Bottom/Left Page)
+
+WATCH (no repetition):
+
+5
+5 distinct letters 
+⟹
+5
+!
+=
+120
+⟹5!=120 words. Correct.
+
+JPG
+
+ENGINEERING (with repetition):
+
+Total letters 
+=
+11
+=11.
+
+Repetitions: E (
+3
+3), N (
+3
+3), G (
+2
+2), I (
+2
+2), R (
+1
+1).
+
+Total arrangements 
+=
+11
+!
+3
+!
+×
+3
+!
+×
+2
+!
+×
+2
+!
+=
+3!×3!×2!×2!
+11!
+	​
+
+ (your note stopped right at setting up the denominator—it's set up accurately!).
+   
+JPG
+
+DIGEST (vowels at the start and end):
+
+Vowels are I, E (
+2
+2 vowels) for the first and last spots 
+⟹
+2
+!
+=
+2
+⟹2!=2 ways.
+
+Remaining 
+4
+4 consonants (D, G, S, T) in the middle 
+4
+4 spots 
+⟹
+4
+!
+=
+24
+⟹4!=24 ways.
+
+Total 
+=
+4
+!
+×
+2
+!
+=
+24
+×
+2
+=
+48
+=4!×2!=24×2=48 words. Correct.
+   
+JPG
+
+DAUGHTER (all vowels together — Chain/Tie Method):
+
+Tie the 
+3
+3 vowels (A, U, E) into 
+1
+1 single unit.
+
+Remaining 
+5
+5 consonants (D, G, H, T, R) + 
+1
+1 vowel block 
+=
+6
+=6 units 
+⟹
+6
+!
+⟹6! ways.
+
+Inside the vowel block, A, U, E can arrange themselves in 
+3
+!
+3! ways.
+
+Total 
+=
+6
+!
+×
+3
+!
+=
+720
+×
+6
+=
+4320
+=6!×3!=720×6=4320 words. Correct.
+   
+JPG
+
+Here is a review of all six problems across both pages (note that the image is rotated 90° clockwise)
+.   
+JPG
+
+Page 1 (Top / Right Side): Combinations
+1. Committee of 6 (from 7 men, 5 ladies)
+
+Problem: Select 4 men and 2 ladies.
+
+Your work: 
+7
+𝐶
+4
+×
+5
+𝐶
+2
+7
+C
+4
+	​
+
+×
+5
+C
+2
+	​
+
+
+Check: Completely correct. If you need the final numerical value:
+
+7
+𝐶
+4
+×
+5
+𝐶
+2
+=
+7
+×
+6
+×
+5
+6
+×
+5
+×
+4
+2
+=
+35
+×
+10
+=
+350
+7
+C
+4
+	​
+
+×
+5
+C
+2
+	​
+
+=
+6
+7×6×5
+	​
+
+×
+2
+5×4
+	​
+
+=35×10=350
+2. Box of Balls (2 white, 3 black, 4 red)
+
+Problem: Draw 3 balls such that at least 1 black ball is included.
+
+Your work:
+
+Case 1 (1 black, 2 others): 
+6
+𝐶
+2
+×
+3
+𝐶
+1
+6
+C
+2
+	​
+
+×
+3
+C
+1
+	​
+
+
+Case 2 (2 black, 1 other): 
+3
+𝐶
+2
+×
+6
+𝐶
+1
+3
+C
+2
+	​
+
+×
+6
+C
+1
+	​
+
+
+Case 3 (3 black, 0 others): 
+3
+𝐶
+3
+×
+6
+𝐶
+0
+3
+C
+3
+	​
+
+×
+6
+C
+0
+	​
+
+
+Check: Completely correct! Evaluating it:
+
+(
+15
+×
+3
+)
++
+(
+3
+×
+6
+)
++
+(
+1
+×
+1
+)
+=
+45
++
+18
++
+1
+=
+64
+(15×3)+(3×6)+(1×1)=45+18+1=64
+
+(Shortcut: Total ways minus ways with no black balls 
+=
+9
+𝐶
+3
+−
+6
+𝐶
+3
+=
+84
+−
+20
+=
+64
+=
+9
+C
+3
+	​
+
+−
+6
+C
+3
+	​
+
+=84−20=64.)
+
+3. Multiple-Choice Examination
+
+Problem: 3 questions, each with 4 choices. Number of ways a student can fail to get all answers correct.
+
+Your work: 
+4
+𝐶
+1
+×
+4
+𝐶
+1
+×
+4
+𝐶
+1
+−
+1
+𝐶
+1
+×
+1
+𝐶
+1
+×
+1
+𝐶
+1
+=
+64
+−
+1
+=
+63
+4
+C
+1
+	​
+
+×
+4
+C
+1
+	​
+
+×
+4
+C
+1
+	​
+
+−
+1
+C
+1
+	​
+
+×
+1
+C
+1
+	​
+
+×
+1
+C
+1
+	​
+
+=64−1=63.
+
+Check: Completely correct!
+
+Page 2 (Bottom / Left Side): Combinations & Probability
+4. Committee of 5 (3 trainees, 4 professors, 6 research associates)
+
+Problem: How many ways can this be done if the committee should have (either) 4 professors and 1 research associate OR all 3 trainees and 2 professors?
+
+Your work: 
+4
+𝐶
+4
+×
+6
+𝐶
+1
++
+3
+𝐶
+3
+×
+4
+𝐶
+2
+=
+12
+4
+C
+4
+	​
+
+×
+6
+C
+1
+	​
+
++
+3
+C
+3
+	​
+
+×
+4
+C
+2
+	​
+
+=12.
+
+Check:
+
+4
+𝐶
+4
+×
+6
+𝐶
+1
+=
+1
+×
+6
+=
+6
+4
+C
+4
+	​
+
+×
+6
+C
+1
+	​
+
+=1×6=6
+
+3
+𝐶
+3
+×
+4
+𝐶
+2
+=
+1
+×
+6
+=
+6
+3
+C
+3
+	​
+
+×
+4
+C
+2
+	​
+
+=1×6=6
+
+Total 
+=
+6
++
+6
+=
+12
+=6+6=12. Completely correct!
+
+5. Probability: Two Balls of the Same Colour
+
+Problem: A bag contains 6 white and 4 black balls. Two balls are drawn at random. Find the probability they are of the same colour.
+
+Your work:
+
+6
+𝐶
+2
+×
+4
+𝐶
+0
++
+4
+𝐶
+2
+×
+6
+𝐶
+0
+10
+𝐶
+2
+=
+15
++
+6
+45
+=
+21
+45
+10
+C
+2
+	​
+
+6
+C
+2
+	​
+
+×
+4
+C
+0
+	​
+
++
+4
+C
+2
+	​
+
+×
+6
+C
+0
+	​
+
+	​
+
+=
+45
+15+6
+	​
+
+=
+45
+21
+	​
+
+
+In your fraction simplification, you wrote 
+30
++
+12
+90
+=
+42
+90
+=
+7
+15
+90
+30+12
+	​
+
+=
+90
+42
+	​
+
+=
+15
+7
+	​
+
+.
+
+Check: Completely correct! (Canceling 
+2
+2 from both top and bottom gives 
+21
+45
+=
+7
+15
+45
+21
+	​
+
+=
+15
+7
+	​
+
+.)
+
+6. Probability: Two Dice (Sum Divisible by 4 or 6)
+
+Problem: Two dice are thrown. What is the probability that the sum of the numbers on the two faces is divisible by 4 or 6?
+
+Your work so far: You correctly listed the possible sums between 
+2
+2 and 
+12
+12 that are divisible by 
+4
+4 or 
+6
+6: 
+4
+,
+6
+,
+8
+,
+12
+4,6,8,12, and you counted the pairs
+.   
+JPG
+
+Quick check on your pair list:
+
+Sum = 4: 
+(
+1
+,
+3
+)
+,
+(
+2
+,
+2
+)
+,
+(
+3
+,
+1
+)
+(1,3),(2,2),(3,1) — 3 pairs
+
+Sum = 6: 
+(
+1
+,
+5
+)
+,
+(
+2
+,
+4
+)
+,
+(
+3
+,
+3
+)
+,
+(
+4
+,
+2
+)
+,
+(
+5
+,
+1
+)
+(1,5),(2,4),(3,3),(4,2),(5,1) — 5 pairs
+
+Sum = 8: 
+(
+2
+,
+6
+)
+,
+(
+3
+,
+5
+)
+,
+(
+4
+,
+4
+)
+,
+(
+5
+,
+3
+)
+,
+(
+6
+,
+2
+)
+(2,6),(3,5),(4,4),(5,3),(6,2) — 5 pairs
+
+Sum = 12: 
+(
+6
+,
+6
+)
+(6,6) — 1 pair
+
+Total favourable outcomes: 
+3
++
+5
++
+5
++
+1
+=
+14
+3+5+5+1=14 pairs.
+
+Total possible outcomes: 
+6
+×
+6
+=
+36
+6×6=36.
+
+Probability:
+
+14
+36
+=
+7
+18
+36
+14
+	​
+
+=
+18
+7
+	​
+
+
+Here is a review of all the problems across both pages (the image is rotated 90° clockwise)
+.   
+image_22b941.jpg
+
+Page 1 (Top / Right Side): Probability
+1. Continuation of Dice Problem (top edge)
+
+Your work: 
+14
+6
+×
+6
+=
+14
+36
+=
+7
+18
+6×6
+14
+	​
+
+=
+36
+14
+	​
+
+=
+18
+7
+	​
+
+
+Check: Completely correct
+.   
+image_22b941.jpg
+
+2. Two Cards from a Pack of 52
+
+Problem: Two cards are drawn at random from a pack of 52 cards. What is the probability that either both are black or both are queens?
+
+Your work:
+
+26
+𝐶
+2
++
+4
+𝐶
+2
+−
+2
+𝐶
+2
+52
+𝐶
+2
+=
+13
+×
+25
++
+6
+−
+1
+26
+×
+51
+52
+C
+2
+	​
+
+26
+C
+2
+	​
+
++
+4
+C
+2
+	​
+
+−
+2
+C
+2
+	​
+
+	​
+
+=
+26×51
+13×25+6−1
+	​
+
+
+Check: Your setup is completely correct! Subtracting 
+2
+𝐶
+2
+2
+C
+2
+	​
+
+ avoids double-counting the two black queens (Spades and Clubs). Finishing the calculation:
+
+325
++
+6
+−
+1
+1326
+=
+330
+1326
+=
+55
+221
+1326
+325+6−1
+	​
+
+=
+1326
+330
+	​
+
+=
+221
+55
+	​
+
+
+   
+image_22b941.jpg
+
+3. Husband & Wife Interview Selection
+
+Problem: A man and his wife appear for an interview for two vacancies. The probability of the husband's selection is 
+1
+7
+7
+1
+	​
+
+ and the wife's is 
+1
+5
+5
+1
+	​
+
+. What is the probability that only one of them is selected?
+
+Your work:
+
+(
+1
+7
+×
+4
+5
+)
++
+(
+6
+7
+×
+1
+5
+)
+=
+4
+35
++
+6
+35
+=
+10
+35
+=
+2
+7
+(
+7
+1
+	​
+
+×
+5
+4
+	​
+
+)+(
+7
+6
+	​
+
+×
+5
+1
+	​
+
+)=
+35
+4
+	​
+
++
+35
+6
+	​
+
+=
+35
+10
+	​
+
+=
+7
+2
+	​
+
+
+Check: Completely correct!
+   
+image_22b941.jpg
+
+4. A & B Contradicting Each Other
+
+Problem: 
+𝐴
+A speaks truth in 
+75
+%
+75% of cases and 
+𝐵
+B in 
+80
+%
+80% of cases. In what percentage of cases are they likely to contradict each other in narrating the same incident?
+
+Your work:
+
+𝑃
+(
+𝐴
+𝑇
+)
+=
+75
+100
+=
+3
+4
+P(A
+T
+	​
+
+)=
+100
+75
+	​
+
+=
+4
+3
+	​
+
+, 
+𝑃
+(
+𝐵
+𝑇
+)
+=
+80
+100
+=
+4
+5
+P(B
+T
+	​
+
+)=
+100
+80
+	​
+
+=
+5
+4
+	​
+
+
+(
+𝐴
+𝐹
+∩
+𝐵
+𝑇
+)
+ or 
+(
+𝐴
+𝑇
+∩
+𝐵
+𝐹
+)
+(A
+F
+	​
+
+∩B
+T
+	​
+
+) or (A
+T
+	​
+
+∩B
+F
+	​
+
+)
+
+(
+25
+100
+×
+80
+100
+)
++
+(
+75
+100
+×
+20
+100
+)
+(
+100
+25
+	​
+
+×
+100
+80
+	​
+
+)+(
+100
+75
+	​
+
+×
+100
+20
+	​
+
+)
+
+Check: Setup is completely correct! Finishing the arithmetic:
+
+(
+1
+4
+×
+4
+5
+)
++
+(
+3
+4
+×
+1
+5
+)
+=
+1
+5
++
+3
+20
+=
+4
++
+3
+20
+=
+7
+20
+(
+4
+1
+	​
+
+×
+5
+4
+	​
+
+)+(
+4
+3
+	​
+
+×
+5
+1
+	​
+
+)=
+5
+1
+	​
+
++
+20
+3
+	​
+
+=
+20
+4+3
+	​
+
+=
+20
+7
+	​
+
+
+
+In percentage: 
+7
+20
+×
+100
+=
+35
+%
+20
+7
+	​
+
+×100=35%
+   
+image_22b941.jpg
+
+Page 2 (Bottom / Left Side): Probability & Simple Interest
+5. 15 Boys, 10 Girls (Select 3 Students)
+
+Problem: From 15 boys and 10 girls, 3 students are selected at random. Find 
+𝑃
+(
+2 boys, 1 girl is selected
+)
+P(2 boys, 1 girl is selected).
+
+Your work: 
+15
+𝐶
+2
+×
+1
+0
+𝐶
+1
+25
+𝐶
+3
+=
+21
+46
+25
+C
+3
+	​
+
+15
+C
+2
+	​
+
+×
+1
+0C
+1
+	​
+
+	​
+
+=
+46
+21
+	​
+
+
+Check: Completely correct!
+
+15
+×
+14
+2
+×
+10
+25
+×
+24
+×
+23
+6
+=
+105
+×
+10
+2300
+=
+1050
+2300
+=
+21
+46
+6
+25×24×23
+	​
+
+2
+15×14
+	​
+
+×10
+	​
+
+=
+2300
+105×10
+	​
+
+=
+2300
+1050
+	​
+
+=
+46
+21
+	​
+
+
+   
+image_22b941.jpg
+
+6. Simple Interest (146 Days)
+
+Problem: Find SI on Rs. 
+1600
+1600 at 
+6
+%
+6% p.a. for 
+146
+146 days.
+
+Your work:
+
+SI
+=
+1600
+×
+6
+×
+146
+100
+×
+365
+SI=
+100×365
+1600×6×146
+	​
+
+
+(Since 
+146
+365
+=
+2
+5
+365
+146
+	​
+
+=
+5
+2
+	​
+
+)
+
+SI
+=
+16
+×
+6
+×
+2
+5
+=
+192
+5
+=
+Rs. 
+38.40
+SI=
+5
+16×6×2
+	​
+
+=
+5
+192
+	​
+
+=Rs. 38.40
+
+Check: Completely correct!
+   
+image_22b941.jpg
+
+7. Sum at 9% p.a. Amounting to Rs. 2921
+
+Problem: A sum at 
+9
+%
+9% per annum simple interest amounts to Rs. 
+2921
+2921 in 
+3
+3 years. Find the sum.
+
+Your work:
+
+𝑃
++
+𝑃
+×
+9
+×
+3
+100
+=
+2921
+P+
+100
+P×9×3
+	​
+
+=2921
+
+127
+𝑃
+100
+=
+2921
+100
+127P
+	​
+
+=2921
+
+𝑃
+=
+292100
+127
+=
+Rs. 
+2300
+P=
+127
+292100
+	​
+
+=Rs. 2300
+
+Check: Completely correct! (
+127
+×
+23
+=
+2921
+127×23=2921.)
+   
+image_22b941.jpg
+
+Here is a review of all the problems and formulas across both pages (note that the image is rotated 90° clockwise):
+
+Page 1 (Top / Right Side): Simple Interest
+1. Sum Amounting to Rs. 854 (2 yrs) and Rs. 969.50 (3½ yrs)
+
+Your work:
+
+Interest for 
+1.5
+1.5 years (
+3
+2
+2
+3
+	​
+
+ yrs) 
+=
+969.50
+−
+854
+=
+115.5
+=969.50−854=115.5
+
+𝑃
+×
+𝑅
+×
+3
+/
+2
+100
+=
+115.5
+⟹
+𝑃
+×
+𝑅
+=
+11550
+×
+2
+3
+=
+7700
+100
+P×R×3/2
+	​
+
+=115.5⟹P×R=
+3
+11550×2
+	​
+
+=7700
+
+Substituting into 
+𝑃
++
+𝑆
+𝐼
+2
+=
+854
+P+SI
+2
+	​
+
+=854:
+
+𝑃
++
+7700
+×
+2
+100
+=
+854
+⟹
+𝑃
++
+154
+=
+854
+⟹
+𝑃
+=
+Rs. 
+700
+P+
+100
+7700×2
+	​
+
+=854⟹P+154=854⟹P=Rs. 700
+
+Rate: 
+𝑅
+=
+7700
+700
+=
+11
+%
+R=
+700
+7700
+	​
+
+=11%
+
+Check: Completely correct!
+   
+JPG
+
+2. Rate for a Sum to Double in 8 Years (SI)
+
+Your work:
+
+𝑆
+𝐼
+=
+𝑃
+⟹
+𝑃
+×
+𝑅
+×
+8
+100
+=
+𝑃
+⟹
+8
+𝑅
+=
+100
+⟹
+𝑅
+=
+25
+2
+=
+12.5
+%
+SI=P⟹
+100
+P×R×8
+	​
+
+=P⟹8R=100⟹R=
+2
+25
+	​
+
+=12.5%
+
+Check: Completely correct!
+   
+JPG
+
+Page 2 (Bottom / Left Side): Simple & Compound Interest
+3. Rs. 8000 Lent Partly at 8% and 10%
+
+Your work:
+
+𝑥
+×
+8
+×
+1
+100
++
+(
+8000
+−
+𝑥
+)
+×
+10
+×
+1
+100
+=
+714
+100
+x×8×1
+	​
+
++
+100
+(8000−x)×10×1
+	​
+
+=714 (small typo in your notes: the second denominator is written as 1000 instead of 100, though your math used 100 correctly)
+
+Solving gives 
+8
+𝑥
++
+80000
+−
+10
+𝑥
+=
+71400
+⟹
+2
+𝑥
+=
+8600
+⟹
+𝑥
+=
+Rs. 
+4300
+8x+80000−10x=71400⟹2x=8600⟹x=Rs. 4300
+
+Check: Completely correct!
+   
+JPG
+
+4. Compound Interest Formulas
+
+Annual: 
+𝐴
+=
+𝑃
+(
+1
++
+𝑅
+100
+)
+𝑛
+A=P(1+
+100
+R
+	​
+
+)
+n
+
+Varying annual rates: 
+𝐴
+=
+𝑃
+(
+1
++
+𝑅
+1
+100
+)
+(
+1
++
+𝑅
+2
+100
+)
+(
+1
++
+𝑅
+3
+100
+)
+A=P(1+
+100
+R
+1
+	​
+
+	​
+
+)(1+
+100
+R
+2
+	​
+
+	​
+
+)(1+
+100
+R
+3
+	​
+
+	​
+
+)
+
+Half-yearly: 
+𝐴
+=
+𝑃
+(
+1
++
+𝑅
+2
+×
+100
+)
+2
+𝑛
+A=P(1+
+2×100
+R
+	​
+
+)
+2n
+
+Quarterly: 
+𝐴
+=
+𝑃
+(
+1
++
+𝑅
+4
+×
+100
+)
+4
+𝑛
+A=P(1+
+4×100
+R
+	​
+
+)
+4n
+
+Fractional time (e.g., 3 yrs 3 months): 
+𝐴
+=
+𝑃
+(
+1
++
+𝑅
+100
+)
+3
+(
+1
++
+3
+12
+×
+𝑅
+100
+)
+A=P(1+
+100
+R
+	​
+
+)
+3
+(1+
+12
+3
+	​
+
+×
+100
+R
+	​
+
+)
+
+Check: Every single formula is correct!
+   
+JPG
+
+5. CI on Rs. 18750 at 8% p.a. for 2 Years 5 Months
+
+Your work:
+
+𝐴
+=
+18750
+(
+108
+100
+)
+2
+(
+1240
+1200
+)
+=
+22599
+A=18750(
+100
+108
+	​
+
+)
+2
+(
+1200
+1240
+	​
+
+)=22599
+
+𝐶
+𝐼
+=
+22599
+−
+18750
+CI=22599−18750
+
+Finishing the subtraction:
+
+𝐶
+𝐼
+=
+22599
+−
+18750
+=
+Rs. 
+3849
+CI=22599−18750=Rs. 3849
+
+Check: Completely correct!
+   
+JPG
+
+Here is a review of all the Compound Interest problems and Clock notes across both pages (note that the image is rotated 90° clockwise):
+
+Page 1 (Top / Right Side): Compound Interest
+1. CI on Rs. 5000 for 3 Years (Rates: 5%, 8%, 10%)
+
+Your work:
+
+Amount
+=
+5000
+(
+1
++
+5
+100
+)
+(
+1
++
+8
+100
+)
+(
+1
++
+10
+100
+)
+=
+6237
+Amount=5000(1+
+100
+5
+	​
+
+)(1+
+100
+8
+	​
+
+)(1+
+100
+10
+	​
+
+)=6237
+
+CI
+=
+6237
+−
+5000
+=
+1237
+CI=6237−5000=1237
+
+Check: Completely correct! (Just note a small typo in your notebook where you wrote 6237 - 500, though your final answer of Rs. 1237 used 5000 accurately.)
+   
+JPG
+
+2. CI on Rs. 25000 at 12% p.a. for 1 Year (Compounded Half-Yearly)
+
+Your work:
+
+𝐴
+=
+25000
+(
+1
++
+12
+2
+×
+100
+)
+2
+=
+25000
+(
+1
++
+6
+100
+)
+2
+A=25000(1+
+2×100
+12
+	​
+
+)
+2
+=25000(1+
+100
+6
+	​
+
+)
+2
+
+𝐴
+=
+25000
+×
+(
+106
+100
+)
+2
+=
+28090
+A=25000×(
+100
+106
+	​
+
+)
+2
+=28090
+
+CI
+=
+28090
+−
+25000
+=
+Rs. 
+3090
+CI=28090−25000=Rs. 3090
+
+Check: Completely correct! (Note: 25000 (106)^2 is missing the /100^2 denominator on that intermediate line, but your final values of 28090 and 3090 are right.)
+   
+JPG
+
+3. Sum Amounting to Rs. 30250 (2 yrs) and Rs. 33275 (3 yrs)
+
+Your work:
+
+Dividing equation (2) by equation (1): 
+33275
+30250
+=
+1
++
+𝑅
+100
+⟹
+1.1
+=
+1
++
+𝑅
+100
+⟹
+𝑅
+=
+10
+%
+30250
+33275
+	​
+
+=1+
+100
+R
+	​
+
+⟹1.1=1+
+100
+R
+	​
+
+⟹R=10%
+
+Substituting 
+𝑅
+=
+10
+%
+R=10% into equation (1):
+
+30250
+=
+𝑃
+(
+11
+10
+)
+2
+=
+𝑃
+(
+121
+100
+)
+30250=P(
+10
+11
+	​
+
+)
+2
+=P(
+100
+121
+	​
+
+)
+𝑃
+=
+30250
+×
+100
+121
+=
+Rs. 
+25000
+P=
+121
+30250×100
+	​
+
+=Rs. 25000
+
+Check: Completely correct!
+   
+JPG
+
+Page 2 (Bottom / Left Side): Clock Notes
+
+Everything in your clock cheat sheet is correct:
+
+Minute hand: 
+60
+ min
+=
+360
+∘
+⟹
+1
+ min
+=
+6
+∘
+60 min=360
+∘
+⟹1 min=6
+∘
+
+Hour hand: 
+12
+ hrs
+=
+360
+∘
+⟹
+1
+ hr
+=
+30
+∘
+⟹
+1
+ min
+=
+0.5
+∘
+12 hrs=360
+∘
+⟹1 hr=30
+∘
+⟹1 min=0.5
+∘
+
+Relative speed (in 1 hour): Minute hand moves 
+60
+ min
+60 min spaces while the hour hand moves 
+5
+ min
+5 min spaces, so the minute hand gains 
+55
+ min
+55 min spaces over the hour hand.
+
+Hands coincide (
+0
+∘
+0
+∘
+) / opposite (
+180
+∘
+180
+∘
+):
+
+1
+1 time every hour
+
+11
+11 times in 
+12
+12 hours
+
+22
+22 times in 
+24
+24 hours
+
+Hands at right angles (
+90
+∘
+90
+∘
+):
+
+2
+2 times every hour
+
+22
+22 times in 
+12
+12 hours
+
+44
+44 times in 
+24
+24 hours
+
+Mirror image shortcut: Subtract the given time from 
+12
+:
+00
+12:00 (or 
+11
+:
+60
+11:60):
+
+4
+:
+30
+⟹
+12
+:
+00
+−
+4
+:
+30
+=
+7
+:
+30
+4:30⟹12:00−4:30=7:30
+
+5
+:
+17
+⟹
+11
+:
+60
+−
+5
+:
+17
+=
+6
+:
+43
+5:17⟹11:60−5:17=6:43
+   
+JPG
+
+Here is a review of all the clock problems across both pages (note that the image is rotated 90° clockwise):
+
+Page 1 (Top / Right Side)
+1. Right Angles Between 2 o'clock and 10 o'clock
+
+Your work:
+
+2 to 4 
+→
+→ 
+3
+3 times (because 3:00 is counted once instead of twice)
+
+4 to 8 
+→
+→ 
+8
+8 times
+
+8 to 10 
+→
+→ 
+3
+3 times (because 9:00 is counted once instead of twice)
+
+Total 
+=
+3
++
+8
++
+3
+=
+14
+=3+8+3=14 times (Option a)
+
+Check: Completely correct!
+
+2. Angle Between Hands at 2:25
+
+Your work:
+
+Minute hand at 5, hour hand past 2 (3 divisions 
+=
+15
+ min
+×
+6
+∘
+=
+90
+∘
+=15 min×6
+∘
+=90
+∘
+).
+
+Minus hour hand movement in 
+25
+25 minutes: 
+25
+2
+=
+12.5
+∘
+2
+25
+	​
+
+=12.5
+∘
+.
+
+90
+∘
+−
+12.5
+∘
+=
+77.5
+∘
+90
+∘
+−12.5
+∘
+=77.5
+∘
+
+Check: Completely correct! (Master formula check: 
+∣
+30
+(
+2
+)
+−
+5.5
+(
+25
+)
+∣
+=
+∣
+60
+−
+137.5
+∣
+=
+77.5
+∘
+∣30(2)−5.5(25)∣=∣60−137.5∣=77.5
+∘
+.)
+
+3. Wall Clock Striking 6 in 10 Seconds
+
+Your work:
+
+6 strikes have 
+5
+5 gaps/intervals 
+→
+10
+5
+=
+2
+ sec/interval
+→
+5
+10
+	​
+
+=2 sec/interval.
+
+12 strikes have 
+11
+11 intervals 
+→
+11
+×
+2
+=
+22
+ sec
+→11×2=22 sec.
+
+Check: Completely correct!
+
+4. Angle at "25 Minutes to 8" (7:35)
+
+Your work:
+
+At 7:35, minute hand is at 7 (35 min), and hour hand has moved past 7 by 
+35
+2
+=
+17
+1
+2
+∘
+2
+35
+	​
+
+=17
+2
+1
+	​
+
+∘
+.
+
+Check: Completely correct! (Since both hands start on 7 at 7:35, the only angle between them is how far the hour hand moved in 35 minutes.)
+
+Page 2 (Bottom / Left Side)
+5. Reflex Angle at 10:25
+
+Your work:
+
+Smaller angle: 
+25
+×
+6
+=
+150
+∘
+25×6=150
+∘
+, plus hour hand movement 
+25
+2
+=
+12.5
+∘
+⟹
+162.5
+∘
+2
+25
+	​
+
+=12.5
+∘
+⟹162.5
+∘
+.
+
+Reflex angle (more than 
+180
+∘
+180
+∘
+): 
+360
+∘
+−
+162.5
+∘
+=
+197.5
+∘
+360
+∘
+−162.5
+∘
+=197.5
+∘
+ (
+197
+1
+2
+∘
+197
+2
+1
+	​
+
+∘
+, Option d).
+
+Check: Completely correct!
+
+6. Time Between 8 and 9 When Hands Are in a Straight Line (Not Together / 
+180
+∘
+180
+∘
+)
+
+Your work:
+
+Initial angle at 8:00 (from 12 going counter-clockwise to 8) 
+=
+4
+×
+30
+∘
+=
+120
+∘
+=4×30
+∘
+=120
+∘
+.
+
+Setting up the equation after 
+𝑥
+x minutes:
+
+120
+∘
+−
+𝑥
+2
++
+6
+𝑥
+=
+180
+∘
+120
+∘
+−
+2
+x
+	​
+
++6x=180
+∘
+11
+𝑥
+2
+=
+60
+⟹
+11
+𝑥
+=
+120
+⟹
+𝑥
+=
+120
+11
+=
+10
+10
+11
+ min past 8
+2
+11x
+	​
+
+=60⟹11x=120⟹x=
+11
+120
+	​
+
+=10
+11
+10
+	​
+
+ min past 8
+
+(Option b)
+
+Check: Completely correct!
+
+7. Direction Problem (12:00 Minute Hand Points East)
+
+Problem: At 12:00, the minute hand points East. At 4:30, in which direction will the hour hand point?
+
+Your answer: Option d (South-West).
+
+Check: At 12:00, North (12 on the clock) is rotated 
+90
+∘
+90
+∘
+ clockwise to become East.
+
+Following that same 
+90
+∘
+90
+∘
+ clockwise rotation around the clock:
+
+3 points South
+
+6 points West
+
+4:30 (halfway between 3 and 6) points South-West.
+
+Your choice (d) is completely correct!
+   
+JPG
+
+Here is a review of all the Clock, Mirror/Water Image, and Seating Arrangement problems across both pages (rotated 90° clockwise).
+
+Page 1 (Top / Right Side): Clocks & Mirror Images
+1. Hands Inclined at 
+60
+∘
+60
+∘
+ Between 4 and 5 (First Time)
+
+Your work:
+
+Initial angle at 4:00 
+=
+120
+∘
+=120
+∘
+
+After 
+𝑥
+x minutes: 
+120
+∘
++
+𝑥
+2
+−
+6
+𝑥
+=
+60
+∘
+120
+∘
++
+2
+x
+	​
+
+−6x=60
+∘
+
+120
+∘
+−
+11
+𝑥
+2
+=
+60
+∘
+⟹
+11
+𝑥
+2
+=
+60
+⟹
+𝑥
+=
+120
+11
+=
+10
+10
+11
+ min past 4
+120
+∘
+−
+2
+11x
+	​
+
+=60
+∘
+⟹
+2
+11x
+	​
+
+=60⟹x=
+11
+120
+	​
+
+=10
+11
+10
+	​
+
+ min past 4 (Option a)
+
+Check: Completely correct.
+
+2. Mirror Reflection Time (8:12)
+
+Problem: The clock shows 12 minutes past 8 o'clock (8:12). Find the reflection time if the mirror is placed in front of it.
+
+Your work: 
+12
+:
+00
+−
+8
+:
+12
+=
+3
+:
+48
+12:00−8:12=3:48 (Option c)
+
+Check: Completely correct.
+
+3. Hands Inclined at 
+90
+∘
+90
+∘
+ Between 5:30 and 6:00
+
+Problem: At what time between 5:30 and 6 will the hands of the clock be inclined at 
+90
+∘
+90
+∘
+?
+
+Check: Using the master formula 
+∣
+30
+𝐻
+−
+5.5
+𝑀
+∣
+=
+90
+∣30H−5.5M∣=90 with 
+𝐻
+=
+5
+H=5 (and 
+𝑀
+>
+30
+M>30 so the minute hand is ahead):
+
+5.5
+𝑀
+−
+150
+=
+90
+⟹
+11
+2
+𝑀
+=
+240
+⟹
+𝑀
+=
+480
+11
+=
+43
+7
+11
+ min past 5
+5.5M−150=90⟹
+2
+11
+	​
+
+M=240⟹M=
+11
+480
+	​
+
+=43
+11
+7
+	​
+
+ min past 5
+
+Your selected answer (Option c: 
+43
+7
+11
+ min past 5
+43
+11
+7
+	​
+
+ min past 5) is completely correct.
+
+4. Mirror Images of Letters (A–T)
+
+Your mirror-image table for letters A through T is accurate. Just keep an eye on N (which flips diagonally) and Q (the tail flips to the bottom-left)—both look right in your notes.
+
+Page 2 (Bottom / Left Side): Water Images & Seating Arrangement
+5. Mirror & Water Images (U–Z, STROKE, FRUIT)
+
+STROKE (mirror image): Reversed left-to-right accurately as horizontal mirror reflection.
+
+Water images (A–Z, FRUIT): Flipping vertically top-to-bottom looks great across the alphabet chart and FRUIT
+.   
+JPG
+
+6. Circular Seating Arrangement
+
+Conditions: Six persons M, N, O, P, Q, and R are sitting in a circle facing the centre.
+
+R is sitting between M and N.
+
+Q is sitting between O and P.
+
+P is sitting to the immediate right of M.
+
+Your diagram check (going counter-clockwise around the circle, facing the centre):
+
+Start at M.
+
+Immediate right of M is P.
+
+Q is between P and O 
+→
+→ Q, then O.
+
+Remaining person between O and M via R is N 
+→
+→ N, then R, then back to M.
+
+Circle order (facing centre): M 
+→
+→ P 
+→
+→ Q 
+→
+→ O 
+→
+→ N 
+→
+→ R
+
+Your answers:
+
+Who is sitting immediate left of O? Looking at the centre from O, Q is on the immediate right and N is on the immediate left. Wait—check your note: you wrote Q (Q is to the right of O if going clockwise, or left if going counter-clockwise). Because your diagram places M 
+→
+→ P (right of M) 
+→
+→ Q 
+→
+→ O 
+→
+→ N 
+→
+→ R, P is to the immediate right of M (counter-clockwise = right). Following that same direction from O:
+
+Immediate left of O (clockwise): Q
+
+Immediate right of O (counter-clockwise): N
+
+So Q is indeed to the immediate left of O!
+
+Who are the neighbours of R? M and N (Option a). Completely correct
+.   
+JPG
+
+Here is a review of all five pages of your aptitude and geometry notes.
+
+1. Time & Work Basics (Page 1)
+
+Q1 (
+𝐴
+=
+10
+A=10 days, 
+𝐵
+=
+20
+B=20 days): Total work 
+=
+20
+=20 units, 
+𝜂
+𝐴
+=
+2
+η
+A
+	​
+
+=2, 
+𝜂
+𝐵
+=
+1
+η
+B
+	​
+
+=1, combined time 
+=
+20
+3
+=
+6
+2
+3
+ days
+=
+3
+20
+	​
+
+=6
+3
+2
+	​
+
+ days. Correct.
+
+Efficiency formula: 
+𝜂
+𝐴
+=
+Total work
+no. of days
+η
+A
+	​
+
+=
+no. of days
+Total work
+	​
+
+. Correct.
+
+Q2 (
+𝐴
+=
+12
+A=12 days, 
+𝐵
+=
+18
+B=18 days): Total work 
+=
+36
+=36 units, 
+𝜂
+𝐴
+=
+3
+η
+A
+	​
+
+=3, 
+𝜂
+𝐵
+=
+2
+η
+B
+	​
+
+=2, combined time 
+=
+36
+5
+=
+7
+1
+5
+ days
+=
+5
+36
+	​
+
+=7
+5
+1
+	​
+
+ days. Correct.
+   
+JPG
+
+2. Aditya & Raman + Prime Factorization (Page 2)
+
+Prime factorization: 
+24
+=
+2
+3
+×
+3
+1
+24=2
+3
+×3
+1
+ and 
+45
+=
+3
+2
+×
+5
+1
+45=3
+2
+×5
+1
+.
+
+LCM & HCF rules: Highest power of prime bases for LCM (
+2
+3
+×
+3
+2
+×
+5
+1
+=
+360
+2
+3
+×3
+2
+×5
+1
+=360); least power for HCF.
+
+Efficiencies: 
+𝜂
+𝐴
+=
+360
+24
+=
+15
+η
+A
+	​
+
+=
+24
+360
+	​
+
+=15 units/day and 
+𝜂
+𝐵
+=
+360
+45
+=
+8
+η
+B
+	​
+
+=
+45
+360
+	​
+
+=8 units/day.
+
+Prime count box: 
+1
+–
+50
+→
+15
+1–50→15, 
+50
+–
+100
+→
+10
+50–100→10, 
+1
+–
+100
+→
+25
+1–100→25, and 
+101
+–
+200
+→
+21
+101–200→21 primes. Everything here is correct.
+   
+JPG
+
+3. Combined Time, Work Left & Fractions (Page 3)
+
+Aditya & Raman continuation: Combined efficiency 
+=
+15
++
+8
+=
+23
+=15+8=23, so total time 
+=
+360
+23
+ days
+=
+23
+360
+	​
+
+ days. Correct.
+
+Three Time & Work problems (
+𝐴
++
+𝐵
++
+𝐶
+=
+4
+8
+13
+A+B+C=4
+13
+8
+	​
+
+ days, fractional work 
+=
+12
+=12 days, work left 
+=
+3
+4
+=
+4
+3
+	​
+
+): All correct as checked earlier.
+
+LCM & HCF of fractions 
+[
+4
+15
+,
+7
+30
+,
+9
+45
+]
+[
+15
+4
+	​
+
+,
+30
+7
+	​
+
+,
+45
+9
+	​
+
+]:
+
+LCM
+=
+LCM
+(
+4
+,
+7
+,
+9
+)
+HCF
+(
+15
+,
+30
+,
+45
+)
+=
+252
+15
+=
+84
+5
+LCM=
+HCF(15,30,45)
+LCM(4,7,9)
+	​
+
+=
+15
+252
+	​
+
+=
+5
+84
+	​
+
+ (can simplify by dividing top and bottom by 
+3
+3).
+
+HCF
+=
+HCF
+(
+4
+,
+7
+,
+9
+)
+LCM
+(
+15
+,
+30
+,
+45
+)
+=
+1
+90
+HCF=
+LCM(15,30,45)
+HCF(4,7,9)
+	​
+
+=
+90
+1
+	​
+
+. Correct.
+   
+JPG
+
+4. LCM of Decimals, Traffic Lights, Ratio & Distance (Page 4)
+
+LCM of 
+3.6
+,
+1.8
+,
+0.144
+3.6,1.8,0.144: Converting to 
+3600
+1000
+,
+1800
+1000
+,
+144
+1000
+1000
+3600
+	​
+
+,
+1000
+1800
+	​
+
+,
+1000
+144
+	​
+
+ and taking 
+LCM
+(
+3600
+,
+1800
+,
+144
+)
+HCF
+(
+1000
+,
+1000
+,
+1000
+)
+=
+3600
+1000
+=
+3.6
+HCF(1000,1000,1000)
+LCM(3600,1800,144)
+	​
+
+=
+1000
+3600
+	​
+
+=3.6. Correct.
+
+Traffic lights (
+8
+:
+27
+:
+12
+ a.m.
+8:27:12 a.m.), Ratio & HCF (
+28
+×
+18
+=
+504
+28×18=504), and Student walking (
+12
+1
+2
+ km
+12
+2
+1
+	​
+
+ km): All correct.
+   
+JPG
+
+5. Geometry Area Formulas (Page 5)
+
+Square (
+𝑎
+2
+a
+2
+ or 
+1
+2
+𝑑
+2
+2
+1
+	​
+
+d
+2
+), Rectangle (
+𝑙
+×
+𝑏
+l×b), Triangle (
+1
+2
+𝑏
+ℎ
+2
+1
+	​
+
+bh and Heron's formula), Trapezium (
+1
+2
+(
+𝑎
++
+𝑏
+)
+ℎ
+2
+1
+	​
+
+(a+b)h): All correct.
+
+Equilateral triangle: Height 
+ℎ
+=
+3
+𝑎
+2
+h=
+2
+3
+	​
+
+a
+	​
+
+, inradius 
+𝑟
+=
+𝑎
+2
+3
+r=
+2
+3
+	​
+
+a
+	​
+
+, and circumradius 
+𝑅
+=
+2
+𝑟
+=
+𝑎
+3
+R=2r=
+3
+	​
+
+a
+	​
+
+ are all correct.
+
+One small note on Parallelogram vs. Rhombus: You wrote 
+area
+=
+1
+2
+×
+𝑑
+1
+×
+𝑑
+2
+area=
+2
+1
+	​
+
+×d
+1
+	​
+
+×d
+2
+	​
+
+ between them with a "same formula" note. Keep in mind that 
+1
+2
+×
+𝑑
+1
+×
+𝑑
+2
+2
+1
+	​
+
+×d
+1
+	​
+
+×d
+2
+	​
+
+ only applies when the diagonals intersect at 
+90
+∘
+90
+∘
+ (like in a rhombus or square), whereas 
+𝑏
+×
+ℎ
+b×h works for both parallelograms and rhombuses.
+   
+image_c27493.jpg
+
+Sign in
+
+Gemini may display inaccurate info, including about people, so double-check its responses.
+
+Google Privacy Policy
+Opens in a new window
+Google Terms of Service
+Opens in a new window
+Your privacy & Gemini Apps
+Opens in a new window
+Sign in
