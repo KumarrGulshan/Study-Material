@@ -7,14 +7,14 @@ It allows clients to treat individual objects (`leaf` nodes) and compositions of
 
 ### Key Concepts:
 - **Part-Whole Hierarchy:** Small parts build up larger wholes, which can in turn be parts of even bigger wholes (like a file inside a folder, inside another folder).
-- **Uniformity:** Both individual items and containers share a common interface [`FileSystemItem`](System-Design/composite-pattern-notes.md:5). Client code doesn't need to know whether it's dealing with a single file or a whole folder.
+- **Uniformity:** Both individual items and containers share a common interface [`FileSystemItem`]. Client code doesn't need to know whether it's dealing with a single file or a whole folder.
 
 ---
 
 ## 2. Real-World Analogy: File System
 A file system is the classic example of the Composite pattern:
 - **File (Leaf Node):** Contains data, has a name and size, but cannot contain other files or folders.
-- **Folder (Composite Node):** Contains a collection of [`FileSystemItem`](System-Design/composite-pattern-notes.md:5) children (which can be files or other folders).
+- **Folder (Composite Node):** Contains a collection of [`FileSystemItem`] children (which can be files or other folders).
 - **Root Folder:** The top-level container holding everything.
 
 ---
