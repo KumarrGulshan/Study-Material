@@ -49,8 +49,8 @@ classDiagram
     Handler o--> Handler : nextHandler
 ```
 - **Client**: Sends the request to the first handler only. Never talks to subsequent handlers.
-- **Handler**: Abstract class or interface defining [`setNextHandler()`](System-Design/chain-of-responsibility-pattern-notes.md) and [`handleRequest()`](System-Design/chain-of-responsibility-pattern-notes.md).
-- **Concrete Handlers**: Implement specific processing logic. If unable to handle the entire request, delegates to [`nextHandler`](System-Design/chain-of-responsibility-pattern-notes.md).
+- **Handler**: Abstract class or interface defining [`setNextHandler()`] and [`handleRequest()`].
+- **Concrete Handlers**: Implement specific processing logic. If unable to handle the entire request, delegates to [`nextHandler`].
 
 ---
 
@@ -64,15 +64,15 @@ classDiagram
 
 ## 5. ATM Dispenser Walkthrough & Examples
 - **Example 1: Withdraw ₹4000**
-  - [`ThousandHandler`](System-Design/chain-of-responsibility-pattern-notes.md) gives 3 x ₹1000 notes (leaving ₹1000).
-  - Passes leftover ₹1000 to [`FiveHundredHandler`](System-Design/chain-of-responsibility-pattern-notes.md), which gives 2 x ₹500 notes.
+  - [`ThousandHandler`] gives 3 x ₹1000 notes (leaving ₹1000).
+  - Passes leftover ₹1000 to [`FiveHundredHandler`], which gives 2 x ₹500 notes.
 - **Example 2: Withdraw ₹600**
-  - [`ThousandHandler`](System-Design/chain-of-responsibility-pattern-notes.md) gives 0 notes (600 / 1000 = 0), passes the full ₹600.
-  - [`FiveHundredHandler`](System-Design/chain-of-responsibility-pattern-notes.md) gives 1 x ₹500 note, passes remaining ₹100.
-  - [`HundredHandler`](System-Design/chain-of-responsibility-pattern-notes.md) gives 1 x ₹100 note.
+  - [`ThousandHandler`] gives 0 notes (600 / 1000 = 0), passes the full ₹600.
+  - [`FiveHundredHandler`]gives 1 x ₹500 note, passes remaining ₹100.
+  - [`HundredHandler`]gives 1 x ₹100 note.
 - **Example 3: Withdraw ₹1500**
-  - [`ThousandHandler`](System-Design/chain-of-responsibility-pattern-notes.md) gives 1 x ₹1000 note, passes ₹500.
-  - [`FiveHundredHandler`](System-Design/chain-of-responsibility-pattern-notes.md) gives 1 x ₹500 note.
+  - [`ThousandHandler`]gives 1 x ₹1000 note, passes ₹500.
+  - [`FiveHundredHandler`]gives 1 x ₹500 note.
 
 ---
 
@@ -241,7 +241,7 @@ public class COR {
 
 1. **DRY Principle (Don't Repeat Yourself)**:
    - The four handlers (`ThousandHandler`, `FiveHundredHandler`, etc.) duplicate identical logic.
-   - **Solution**: Merge into a single generic [`NoteHandler(int denomination, int numNotes)`](System-Design/chain-of-responsibility-pattern-notes.md) class.
+   - **Solution**: Merge into a single generic [`NoteHandler(int denomination, int numNotes)`] class.
    ```java
    class NoteHandler extends MoneyHandler {
        private final int denomination;
@@ -270,7 +270,7 @@ public class COR {
 
 2. **Atomicity & Stock Checks**:
    - Real ATMs check upfront whether the complete amount can be dispensed before mutating stock or dispensing cash. If the ATM runs out midway, partial notes shouldn't be handed out while updating stock.
-   - **Solution**: Implement a [`canDispense()`](System-Design/chain-of-responsibility-pattern-notes.md) check first or implement rollback logic.
+   - **Solution**: Implement a [`canDispense()`] check first or implement rollback logic.
 
 3. **Validation for Odd Amounts**:
    - Trying to withdraw an amount like ₹4050 leaves ₹50 at the end which triggers an "insufficient funds" error, even though the issue is that the amount isn't a multiple of the lowest denomination (e.g., ₹100).
